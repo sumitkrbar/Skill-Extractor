@@ -1,0 +1,520 @@
+{
+  "metadata": {
+    "source_file": "AI_ML_ee6d9b5076.pdf",
+    "parsed_sections": [
+      "unknown"
+    ],
+    "total_chunks": 33
+  },
+  "role": "Graduate Engineer Trainee F AIIML and Post Graduate Engineer Trainee F AIIML",
+  "experience": {
+    "min_years": null,
+    "max_years": null,
+    "source": "3-month internship from a recognized company"
+  },
+  "technical_skills": {
+    "explicit": [
+      {
+        "skill": "Python",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Python (computer programming)",
+        "normalization_method": "embedding",
+        "esco_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d"
+      },
+      {
+        "skill": "NumPy",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "NumPy",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Pandas",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Pandas",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "TensorFlow",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "TensorFlow",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Keras",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Keras",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "YOLO",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "YOLO",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "CNNs",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "CNNs",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "RNNs",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "RNNs",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Transformers",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Transformers",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "NLP",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "NLP",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Exploratory Data Analysis (EDA)",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Exploratory Data Analysis (EDA)",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Scikit-learn",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Scikit-learn",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "AWS",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "AWS",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Azure",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Azure",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "SageMaker",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "SageMaker",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Azure ML",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Azure ML",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Databricks",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Databricks",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "APIs",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "APIs",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "audio and voice analytics",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "audio and voice analytics",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "feature extraction",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "feature extraction",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "signal processing",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "signal processing",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/cfa2be0d-96d5-4017-a866-962efb9c5070"
+      },
+      {
+        "skill": "computer vision",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "computer vision",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/7b0d5000-00da-4864-b776-6de49a87a669"
+      },
+      {
+        "skill": "object detection",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "object detection",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "image classification",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "image classification",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "video analytics",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "video analytics",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "segmentation",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "segmentation",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "tracking",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "tracking principles",
+        "normalization_method": "embedding",
+        "esco_uri": "http://data.europa.eu/esco/skill/bc9f3c50-ff9f-42b5-a2e9-c388779c707b"
+      },
+      {
+        "skill": "sentiment analysis",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "sentiment analysis",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "text classification",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "debt classification",
+        "normalization_method": "fuzzy",
+        "esco_uri": "http://data.europa.eu/esco/skill/5c2a951c-9eb3-45a7-af45-39f3bf3a095d"
+      },
+      {
+        "skill": "topic modeling",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "topic modeling",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "independently",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "independently",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "conduct",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "conduct",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Analyse",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "analyse issues",
+        "normalization_method": "embedding",
+        "esco_uri": "http://data.europa.eu/esco/skill/f4cb64be-4215-4dbf-8649-70ae33228802"
+      },
+      {
+        "skill": "part",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "part",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "documentation",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "documentation",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "work",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "work",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "maintain",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "maintain",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Prepare",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Prepare",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "analytical",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "analytical",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "stay",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "stay",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "thinking",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "thinking",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "check",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "check",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Support",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Support",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "communication",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "communication",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7"
+      },
+      {
+        "skill": "model performance",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "model performance",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "structured",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "structured",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "computer vision prototypes, PoCs",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "computer vision prototypes, PoCs",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "experiment records",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "experiment records",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "modeling",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "modeling",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "deep learning",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "deep learning",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/ecc4552a-92c5-4222-b18d-faf5ac841080"
+      },
+      {
+        "skill": "techniques",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "techniques",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "tasks",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "tasks",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "designing",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "designing",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      }
+    ],
+    "implicit": []
+  },
+  "behavioral_competencies": [
+    {
+      "chunk": "Our highly engaged workforce is a reflection of the work environment that inspires excellence, continuous learning and a culture that encourages employees to innovate.",
+      "section": "unknown",
+      "competency": "Innovation",
+      "matched_indicator": "Identifies and utilizes newer technology or solutions to increase job effectiveness",
+      "score": 0.5210000276565552
+    },
+    {
+      "chunk": "Clean, transform, and prepare datasets from multiple sources.",
+      "section": "unknown",
+      "competency": "Decision Making",
+      "matched_indicator": "Collect and integrate information from a variety of sources.",
+      "score": 0.5849999785423279
+    },
+    {
+      "chunk": "TATA POWER EDA and basic statistics Familiarity with ML libraries such as Scikit-learn: Understanding of: CNNs, RNNs, Transformers (nice-to-have) NLP fundamentals (preferred) Soft Skills: Strong analytical and problem-solving abilities: Cognitive skills and structured thinking: Good presentation and communication skills High energy, curiosity, and willingness to learn.",
+      "section": "unknown",
+      "competency": "Abstract Reasoning",
+      "matched_indicator": "Ability to learn new skills quickly and efficiently.",
+      "score": 0.5320000052452087
+    }
+  ]
+}

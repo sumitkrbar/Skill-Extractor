@@ -1,0 +1,402 @@
+{
+  "metadata": {
+    "source_file": "Tech_Support_Executive_JD_v2.pdf",
+    "parsed_sections": [
+      "unknown"
+    ],
+    "total_chunks": 23
+  },
+  "role": "Tech Support Executive",
+  "experience": {
+    "min_years": null,
+    "max_years": null,
+    "source": "basic hands-on experience with sql (queries, joins, data validation) familiarity with postman or insomnia for api testing experience with jira or similar project management tools"
+  },
+  "technical_skills": {
+    "explicit": [
+      {
+        "skill": "SQL",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "SQL",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742"
+      },
+      {
+        "skill": "APIs",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "APIs",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Postman",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Postman",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Insomnia",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Insomnia",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Excel",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Excel",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Google Sheets",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Google Sheets",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "JIRA",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "JIRA",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "analytical",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "analytical",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "ensuring",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "ensuring",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "smooth data flow",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "smooth data flow",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Track",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Track",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "work",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "work",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "detail - oriented",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "detail - oriented",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "business operations effectively",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "business operations effectively",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Ensure",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Ensure",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "communication",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "communication",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7"
+      },
+      {
+        "skill": "data integrity,",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "data integrity,",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "troubleshooting",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "troubleshoot",
+        "normalization_method": "fuzzy",
+        "esco_uri": "http://data.europa.eu/esco/skill/334e3e49-fb02-4051-809a-f06adfdc1c40"
+      },
+      {
+        "skill": "Create",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Create",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "issues",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "issues",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "support",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "support",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Act",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Act",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Log",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "logging",
+        "normalization_method": "embedding",
+        "esco_uri": "http://data.europa.eu/esco/skill/e8488824-3865-4d2a-97e9-fe4647d6add3"
+      },
+      {
+        "skill": "thinking",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "thinking",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Support",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Support",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Monitor",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Monitor",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "coordinate",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "coordinate",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "serve",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "serve",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "problem - solving",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "solve problems",
+        "normalization_method": "embedding",
+        "esco_uri": "http://data.europa.eu/esco/skill/adc6dc11-3376-467b-96c5-9b0a21edc869"
+      },
+      {
+        "skill": "Troubleshoot",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "troubleshoot",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/334e3e49-fb02-4051-809a-f06adfdc1c40"
+      },
+      {
+        "skill": "Manage",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Manage",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "skills",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "skills",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "compliance",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "compliance",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "maintaining",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "maintaining",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Identify",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Identify",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "system issues",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "system issues",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      }
+    ],
+    "implicit": []
+  },
+  "behavioral_competencies": [
+    {
+      "chunk": "Tech Support Executive Role Overview We are seeking a detail-oriented and proactive Tech Support Executive to serve as the first point of contact for all technical queries across the organization.",
+      "section": "unknown",
+      "competency": "Team Leadership",
+      "matched_indicator": "Provides the necessary support and guidance to team members to help them carry out their assigned tasks appropriately",
+      "score": 0.5289999842643738
+    },
+    {
+      "chunk": "The role involves troubleshooting system issues, maintaining data integrity, and ensuring seamless coordination between internal teams to support business operations effectively.",
+      "section": "unknown",
+      "competency": "Develop and Empower Talent",
+      "matched_indicator": "Coordinates with relevant internal and external people/departments to ensure team members have adequate opportunities to enhance their skills and abilities.",
+      "score": 0.593999981880188
+    },
+    {
+      "chunk": "Key Responsibilities Act as the first point of contact for all tech-related queries/issues across the organization",
+      "section": "unknown",
+      "competency": "Strategic Thinking",
+      "matched_indicator": "Communicates strategic priorities effectively to team members to ensure alignment.",
+      "score": 0.515999972820282
+    },
+    {
+      "chunk": "Monitor and maintain data consistency and system sanity",
+      "section": "unknown",
+      "competency": "Process Adherence",
+      "matched_indicator": "Understands the need for standard operating procedures in the workplace to ensure consistency",
+      "score": 0.5249999761581421
+    },
+    {
+      "chunk": "Ensure quick turnaround time and minimal disruption to business operations",
+      "section": "unknown",
+      "competency": "Decision Making",
+      "matched_indicator": "Makes timely decisions to avoid negative repercussions",
+      "score": 0.5009999871253967
+    },
+    {
+      "chunk": "Strong problem-solving and analytical thinking",
+      "section": "unknown",
+      "competency": "Abstract Reasoning",
+      "matched_indicator": "Ability to think abstractly, finding patterns and relationships to solve novel problems",
+      "score": 0.6269999742507935
+    },
+    {
+      "chunk": "Attention to detail with a focus on data accuracy",
+      "section": "unknown",
+      "competency": "Attention to Detail",
+      "matched_indicator": "Can focus on and work on small pieces of data with accuracy, while maintaining speed in work",
+      "score": 0.6039999723434448
+    },
+    {
+      "chunk": "Good communication skills and ability to work with cross-functional teams",
+      "section": "unknown",
+      "competency": "Team Development and Collaboration",
+      "matched_indicator": "Builds cross-functional teams to achieve strategic objectives and foster collaboration",
+      "score": 0.628000020980835
+    }
+  ]
+}

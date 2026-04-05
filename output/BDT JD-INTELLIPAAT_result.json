@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "source_file": "BDT JD-INTELLIPAAT.pdf",
+    "parsed_sections": [
+      "unknown",
+      "responsibilities"
+    ],
+    "total_chunks": 22
+  },
+  "role": "Business Development Trainee/Associate",
+  "experience": {
+    "min_years": null,
+    "max_years": null,
+    "source": "should have decent exposure working with any crm like salesforce, zoho, etc."
+  },
+  "technical_skills": {
+    "explicit": [
+      {
+        "skill": "identify",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "identify",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "work",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "work",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "research",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "research",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Fast - learner",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Fast - learner",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "time",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "time",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Consistentlyachieve",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Consistentlyachieve",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Consistently",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Consistently",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "under stress",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "under stress",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "persuade",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "persuade",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "up on leads and",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "up on leads and",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "understand",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "understand",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "negotiate",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "negotiate price",
+        "normalization_method": "embedding",
+        "esco_uri": "http://data.europa.eu/esco/skill/7ee9fb56-91b1-4363-b51f-ea54ae1b5761"
+      },
+      {
+        "skill": "product portfolio",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "product portfolio",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Identifying",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Identifying",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "maintaining",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "maintaining",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Managing",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Managing",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "all customer interactions",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "all customer interactions",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "conduct",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "conduct",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "potential prospects",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "potential prospects",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "revenue targets",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "revenue targets",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Calling",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Calling",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "self - motivated",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "self - motivated",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Proactively",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Proactively",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Follow",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Follow",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "pitch",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "pitch",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "understanding",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "understanding",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      }
+    ],
+    "implicit": []
+  },
+  "behavioral_competencies": [
+    {
+      "chunk": "⦁ Follow up on leads and conduct research to identify potential prospects.",
+      "section": "responsibilities",
+      "competency": "Agility and Change Management",
+      "matched_indicator": "Leads change initiatives and communicates the vision effectively to the team",
+      "score": 0.5989999771118164
+    },
+    {
+      "chunk": "⦁ Consistentlyachieve revenue targets in line with team/organizational objectives.",
+      "section": "responsibilities",
+      "competency": "Strategic Thinking",
+      "matched_indicator": "Aligns team objectives with organizational strategy and vision, ensuring coherence",
+      "score": 0.5899999737739563
+    },
+    {
+      "chunk": "⦁ Proactively identifying cross-selling/up-selling opportunities with existing customers.",
+      "section": "responsibilities",
+      "competency": "Drives Innovation and Change",
+      "matched_indicator": "Promotes and initiates innovative solutions to address business issues for clients; the ability to generate new ideas, align processes, or find new solutions",
+      "score": 0.5270000100135803
+    },
+    {
+      "chunk": "⦁ Managing all pre-sales to post-sales support activities for the assigned leads.",
+      "section": "responsibilities",
+      "competency": "Learning and Growth Orientation",
+      "matched_indicator": "Leads initiatives for knowledge sharing and continuous improvement across the organization",
+      "score": 0.5230000019073486
+    },
+    {
+      "chunk": "⦁ To understand customer requirements in the geography assigned and future product portfolio improvement based on past customer feedback.",
+      "section": "responsibilities",
+      "competency": "Customer Centricity",
+      "matched_indicator": "Demonstrates an ability to accurately understand and deliver on customer requirements",
+      "score": 0.6000000238418579
+    },
+    {
+      "chunk": "Skills Preferred: ⦁ Excellent spoken and verbal skills ⦁ Abilityto persuade and negotiate ⦁",
+      "section": "responsibilities",
+      "competency": "Abstract Reasoning",
+      "matched_indicator": "Ability to learn new skills quickly and efficiently.",
+      "score": 0.6240000128746033
+    },
+    {
+      "chunk": "Abilityto work under stress ⦁",
+      "section": "responsibilities",
+      "competency": "Stress Management",
+      "matched_indicator": "Demonstrates the ability to maintain stability with regards to one's emotions as well as work when faced with challenges.",
+      "score": 0.6010000109672546
+    }
+  ]
+}

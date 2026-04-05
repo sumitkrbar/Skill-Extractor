@@ -1,0 +1,369 @@
+JD → Skills & Competency Extraction Pipeline (Production-
+Ready Detailed Plan) 
+ 
+1. Objective 
+Build a robust system that: - Accepts Job Descriptions (JD) in any format - Extracts: - Role, 
+company, experience - Explicit skills - Implicit skills - Behavioral competencies (from BI 
+DB) - Outputs structured, explainable JSON 
+ 
+2. Core Design Philosophy (IMPORTANT) 
+This is NOT just entity extraction. 
+It is a hybrid semantic system: 
+• Explicit extraction → surface-level 
+• Implicit extraction → semantic inference 
+• Competency mapping → intent alignment 
+ 
+3. High-Level Architecture 
+Pipeline: 
+Input → Preprocess → Chunking → Explicit Extraction → Normalization → Parallel Semantic 
+Mapping → Scoring → Output → Feedback Loop 
+ 
+4. Stage-wise Detailed Plan 
+ 
+STAGE 0 — Input Handling & Preprocessing 
+Goal 
+Convert all inputs into clean structured text. 
+Input Types 
+• PDF → pdfplumber • DOCX → python-docx 
+• HTML → BeautifulSoup 
+• Image → pytesseract (OCR) 
+Steps 
+1. Extract raw text 
+2. Document may contain text + image or just image, so OCR fallback is required. 
+3. Clean: 
+o Remove headers/footers 
+o Remove legal/company noise 
+4. Preserve: 
+o Bullet structure 
+o Line breaks 
+Output 
+• clean_text 
+• sectioned_text 
+ 
+STAGE 1 — Chunking (CRITICAL FOUNDATION) 
+Goal 
+Break JD into semantically meaningful units. 
+Why 
+• Embeddings operate on chunks 
+• Competency mapping depends on chunk meaning 
+Method (Hierarchical) 
+Step 1: Section Detection 
+• Regex-based detection (fast) 
+• Optional LLM fallback 
+Sections: - Responsibilities - Requirements - Skills 
+Step 2: Bullet Extraction 
+• Regex: split on bullets (-, •, *) 
+• Handle messy PDF formatting 
+Step 3: Sentence Segmentation 
+• Tool: spaCy Step 4: Merge Small Chunks 
+• Merge chunks with <4 words 
+• Preserve meaning 
+Step 5: Attach Metadata 
+Each chunk: 
+{ “text”: “Develop scalable backend systems”, “section”: “responsibilities” } 
+Output 
+List of structured chunks 
+ 
+STAGE 2 — Explicit Skill Extraction (STRICT LLM) 
+Goal 
+Extract ONLY explicitly mentioned entities 
+Model 
+• Local: Qwen2.5  
+Prompt Rules 
+• No inference 
+• No hallucination 
+• Only extract visible data 
+Output 
+{ “skills_explicit”: [], “role”: ““,”experience”: {} } 
+Why strict? 
+Prevents noisy implicit skill generation 
+ 
+STAGE 3 — Validation Layer (detailed plan at the end) 
+Goal 
+Improve reliability 
+Tools 
+• JobBERT (optional NER) • Regex (for experience parsing) 
+Use 
+• Cross-check LLM output 
+• Add missing entities with low confidence 
+ 
+STAGE 4 — Normalization (Detailed plan at the end) 
+Goal 
+Standardize extracted skills using skill dictionary  
+Methods 
+1. Exact match 
+2. Fuzzy match (rapidfuzz) 
+3. Embedding similarity fallback 
+Example 
+• JS → JavaScript 
+• Node → Node.js 
+ 
+STAGE 5 — PARALLEL SEMANTIC MAPPING (CORE) 
+This is the most important part. 
+ 
+5A — Soft Skill Mapping (Competencies) 
+Input 
+• JD chunks 
+• BI DB 
+DB Structure 
+• competencyName 
+• behaviouralIndicator[] 
+Method 
+1. Flatten BI DB 
+2. Generate embeddings 
+3. Store in FAISS / pgvector Matching 
+JD chunk → embedding → top-k BI matches 
+Optional 
+LLM re-ranking for precision 
+Output 
+{ “competency”: “Strategic Thinking”, “score”: 0.84, “evidence”: [] } 
+ 
+5B — Implicit Skill Extraction 
+Problem 
+Not all skills are explicitly mentioned 
+Solution 
+Build/use a Skill Knowledge Base 
+ 
+Option 1 (Recommended) 
+Skill Ontology DB 
+Structure: 
+{ “skill”: “Distributed Systems”, “aliases”: [], “related”: [] } 
+ 
+Option 2 (Faster) 
+Large Skill List 
+Sources: - ESCO - O*NET - Custom list 
+ 
+Method 
+JD chunk → embedding → similarity search with skill DB 
+Output 
+{ “implicit_skills”: [ “distributed systems”, “scalability” ] } 
+ 5C — (Optional) LLM-assisted Concept Extraction 
+Prompt: 
+“Extract 2–3 core technical concepts from this sentence” 
+Used as fallback only 
+ 
+STAGE 6 — Aggregation & Scoring 
+Goal 
+Combine signals into final scores 
+Formula Example 
+final_score = 0.5 * embedding_similarity + 0.3 * llm_score + 0.2 * frequency 
+Aggregation 
+• Group by competency 
+• Take max or avg 
+ 
+STAGE 7 — Evidence Tracking 
+MUST HAVE 
+Each output must include: 
+• source JD chunk 
+• matched BI or skill 
+Why 
+• Debugging 
+• Explainability 
+• Trust 
+ 
+STAGE 8 — Output Schema Validation 
+Tool 
+• jsonschema Purpose 
+• Ensure correctness 
+• Retry invalid outputs 
+ 
+STAGE 9 — Caching 
+Tool 
+• Redis 
+Strategy 
+• Hash JD text 
+• Cache results 
+ 
+STAGE 10 — Active Learning Loop 
+Tool 
+• Label Studio 
+Flow 
+Low confidence → Human review → Label → Improve system 
+ 
+9. Final Insight 
+Two separate semantic problems: 
+1. JD → Technical Skills 
+2. JD → Behavioral Competencies 
+Solve both independently and merge. 
+ 
+END 
+ 
+ 
+STAGE 3 — Validation & Correction Layer (Detailed Document) 
+ 1. Objective 
+The Validation & Correction Layer ensures that outputs generated by the LLM (Stage 2) are: 
+• Accurate 
+• Complete 
+• Context-aware 
+• Reliable for downstream processing 
+This stage transforms raw, probabilistic outputs into validated, structured data. 
+ 
+2. Why This Stage is Critical 
+LLMs are inherently non-deterministic and prone to: 
+2.1 False Negatives (Missed Entities) 
+• Example: JD mentions “Python and SQL” 
+• LLM extracts only “Python” 
+2.2 False Positives (Hallucinations) 
+• Example: LLM outputs “REST APIs” even if not present 
+2.3 Incorrect Structuring 
+• Example: “3–5 years” parsed incorrectly 
+2.4 Context Misinterpretation 
+• Example: “Nice to have: AWS” marked as required 
+ 
+3. Core Responsibilities 
+Stage 3 performs five key functions: 
+1. Validation — Verify extracted data against source text 
+2. Recovery — Identify and add missing entities 
+3. Parsing — Extract structured fields deterministically 
+4. Contextualization — Apply section-based meaning 
+5. Scoring — Assign confidence to each entity  
+4. Sub-Modules 
+ 
+4.1 Skill Validation (Text Verification) 
+Goal 
+Ensure extracted skills actually exist in the JD 
+Method 
+• Perform fuzzy or exact matching between extracted skill and JD text 
+• If match score is low → reduce confidence 
+Example Logic 
+• If similarity < threshold → mark as low confidence 
+Outcome 
+• Eliminates hallucinated skills 
+• Improves precision 
+ 
+4.2 Missed Skill Recovery (NER-Assisted) 
+Goal 
+Recover skills missed by LLM 
+Method 
+1. Run a secondary extractor (NER model) on JD 
+2. Extract candidate skills 
+3. Compare with LLM output 
+4. Add missing skills with lower confidence 
+Outcome 
+• Improves recall 
+• Complements LLM weaknesses 
+ 4.3 Experience Parsing (Deterministic Extraction) 
+Goal 
+Extract years of experience accurately 
+Problem 
+LLMs are unreliable for numeric parsing 
+Method 
+• Use rule-based parsing (patterns for ranges, minimum, plus formats) 
+• Convert into structured format: 
+min_years, max_years 
+Outcome 
+• Accurate and consistent experience extraction 
+ 
+4.4 Context Validation (Section-Aware Filtering) 
+Goal 
+Interpret meaning based on JD sections 
+Method 
+• Use section metadata from Stage 1 
+• Apply rules: 
+o “requirements” → required skills 
+o “preferred” → optional skills 
+Outcome 
+• Prevents misclassification 
+• Preserves semantic intent 
+ 
+4.5 Confidence Scoring 
+Goal 
+Assign a reliability score to each extracted entity Inputs for scoring 
+• LLM presence (was it extracted?) 
+• NER presence (was it detected independently?) 
+• Text match score (how strongly it matches JD) 
+Output 
+Each entity is assigned a confidence score between 0 and 1 
+Outcome 
+• Enables filtering of weak signals 
+• Supports ranking and decision-making 
+• Improves explainability 
+ 
+5. Output Structure 
+After validation, output becomes: 
+• Clean 
+• Verified 
+• Scored 
+• Traceable 
+Each entity includes: 
+• Value 
+• Confidence score 
+• Source (LLM / NER / both) 
+ 
+6. Design Principles 
+• Do not trust LLM output blindly 
+• Use deterministic methods for structured fields 
+• Combine multiple signals for reliability 
+• Maintain traceability (source + evidence) • Apply context awareness at all times 
+ 
+7. Common Pitfalls 
+• Skipping validation entirely 
+• Overriding LLM blindly with NER 
+• Ignoring section context 
+• Not assigning confidence scores 
+• Treating all extracted skills equally 
+ 
+8. Summary 
+Stage 3 acts as a quality control layer between extraction and semantic processing. 
+It ensures that: 
+• Inputs to later stages are reliable 
+• Errors from LLM are corrected early 
+• The system maintains high precision and recall 
+Without this stage, the pipeline becomes unstable and untrustworthy. 
+ 
+STAGE 4 — Normalization 
+ 
+Objective 
+Standardize extracted skills into a canonical form to ensure consistency across the 
+pipeline. 
+ 
+Why Required 
+• Eliminates duplicates (e.g., “JS”, “Javascript”) 
+• Improves semantic matching accuracy 
+• Ensures consistent storage and scoring 
+ Required Resources 
+1. Canonical Skill Dictionary 
+o Maps standard skill names to aliases 
+o Example structure: 
+▪ Canonical → [aliases] 
+2. Fuzzy Matching Library 
+o Tool: rapidfuzz 
+3. Embedding Model (Fallback) 
+o Model: all-MiniLM-L6-v2 
+ 
+Normalization Process 
+For each extracted skill: 
+Step 1 — Exact Match 
+Check if skill directly exists in canonical dictionary 
+ 
+Step 2 — Alias Match 
+Match against known aliases and map to canonical form 
+ 
+Step 3 — Fuzzy Matching 
+Use string similarity to match variations 
+• Apply threshold to avoid incorrect mapping 
+ 
+Step 4 — Embedding Matching (Fallback) 
+• Convert skill to embedding 
+• Compare with skill database embeddings 
+• Select closest match if similarity exceeds threshold 
+ Step 5 — Unknown Handling 
+If no match found: 
+• Retain original skill 
+• Assign lower confidence 
+ 
+Output Format 
+Each normalized skill should include: 
+• Canonical name 
+• Mapping method (exact / alias / fuzzy / embedding) 
+ 
+Key Considerations 
+• Use high thresholds to avoid incorrect mappings 
+• Do not merge semantically different skills 
+• Perform normalization before semantic matching 
+ 
+Summary 
+Normalization converts raw extracted skills into a standardized representation, enabling 
+accurate downstream processing and matching. 
+ 
+ 

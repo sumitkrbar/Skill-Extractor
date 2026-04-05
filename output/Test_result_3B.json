@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "source_file": "Test.pdf",
+    "parsed_sections": [
+      "unknown"
+    ],
+    "total_chunks": 29
+  },
+  "role": "Innovative Work Environment",
+  "experience": {
+    "min_years": null,
+    "max_years": null,
+    "source": "hiring process step 1 step 2 step 3 step 4 step 5 step 5 pre-placement a. prescreening process online technical technical technical selected • • • • talk – student selection assessment interview with interview with candidates are b. register on (60 mins) technical team hiring manager informed • achnet.com (30 mins) ( 30 mins) followed by • c. complete your digital hr discussion profile along with a video bio d. testimonial {video} (improves selection chances)"
+  },
+  "technical_skills": {
+    "explicit": [],
+    "implicit": []
+  },
+  "behavioral_competencies": [
+    {
+      "chunk": "(Silicon Valley) Incubated by TESCRA Inc • Created by IIT’ians (with Passion & • Perfection) Led by a Visionary Leadership team • Progressive path for becoming a unicorn in • the next 3-5 years ACHNET is a community of Achievers aka • “Achiever's Network” #1 Worlds Leading AI-driven marketplace & • and employee transformation platform Explore more: www.achnet.com • COMPANY OVERVIEW Achiever’s Network is an AI Agent–driven professional development and hiring platform powered by iJupiter .",
+      "section": "unknown",
+      "competency": "Driving Innovation and Creativity",
+      "matched_indicator": "Understands the future of the industry and is effectively able to ensure the organization stays ahead of the curve by innovating continuously.",
+      "score": 0.5120000243186951
+    },
+    {
+      "chunk": "For professionals, it supports career growth with tools like video resumes, skill badges, and coaching sessions, while enabling seamless collaboration with certified coaches through a dedicated marketplace.",
+      "section": "unknown",
+      "competency": "Coaching and Development",
+      "matched_indicator": "Engages in regular coaching sessions to discuss progress, challenges, and growth opportunities",
+      "score": 0.6269999742507935
+    },
+    {
+      "chunk": "• Reducing Hiring Time •Finding New Opportunities Client Acquisition • • Improving Employee productivity",
+      "section": "unknown",
+      "competency": "Innovation",
+      "matched_indicator": "Identifies and utilizes newer technology or solutions to increase job effectiveness",
+      "score": 0.5630000233650208
+    },
+    {
+      "chunk": "DELIVERING TAILORED SOLUTIONS For Business For Professionals For Coaches Optimizing Talent Management •Establishing Credibility A marketplace for Coaches",
+      "section": "unknown",
+      "competency": "Team Development and Collaboration",
+      "matched_indicator": "Coaches team members to enhance their skills and capabilities through challenging opportunities",
+      "score": 0.6740000247955322
+    }
+  ]
+}

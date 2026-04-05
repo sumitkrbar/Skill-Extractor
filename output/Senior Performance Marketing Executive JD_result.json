@@ -1,0 +1,244 @@
+{
+  "metadata": {
+    "source_file": "Senior Performance Marketing Executive JD.pdf",
+    "parsed_sections": [
+      "unknown"
+    ],
+    "total_chunks": 21
+  },
+  "role": "Senior Performance Marketing Executive",
+  "experience": {
+    "min_years": 2,
+    "max_years": 5,
+    "source": "2-5 years of experience in performance marketing / growth marketing"
+  },
+  "technical_skills": {
+    "explicit": [
+      {
+        "skill": "Google Ads",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Google Ads",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Meta Ads",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Meta Ads",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Marketing funnels",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Marketing funnels",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Attribution & analytics",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Attribution & analytics",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "CRO and landing page optimization",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "CRO and landing page optimization",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "creative teams",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "creative teams",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "growth",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "growth",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "managing",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "managing",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "large ad",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "large ad",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Manage",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Manage",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "speak",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "speak",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Drive",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Drive",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Lead",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Lead",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "serve",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "serve",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "think",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "think",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "this momentum",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "this momentum",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "marketing",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "marketing",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "new",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "new",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "take",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "take",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "social media",
+        "source": "jobbert",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "social mediation",
+        "normalization_method": "fuzzy",
+        "esco_uri": "http://data.europa.eu/esco/skill/2b3ac8b9-a5bd-4ec1-bb9a-f499fb3aa8d3"
+      }
+    ],
+    "implicit": []
+  },
+  "behavioral_competencies": [
+    {
+      "chunk": "Collaborate with sales, product, and creative teams 🎯 What Makes You a Great Fit  2-5 years of experience in performance marketing / growth marketing ",
+      "section": "unknown",
+      "competency": "Coaching and Development",
+      "matched_indicator": "Acts as a mentor and role model, sharing experiences and insights to inspire growth",
+      "score": 0.6029999852180481
+    },
+    {
+      "chunk": "Deep understanding of: Marketing funnels, Attribution & analytics, CRO and landing page optimization  Strong analytical, communication, and decision-making skill Why Join Us?",
+      "section": "unknown",
+      "competency": "Customer-centric & Satisfaction",
+      "matched_indicator": "Demonstrating an ability to probe and gain deep insights about the customers' stated and unstated needs in order to provide them with the most optimal solution",
+      "score": 0.5479999780654907
+    },
+    {
+      "chunk": "What you’ll find instead is a culture built on speed, experimentation, and extreme ownership.",
+      "section": "unknown",
+      "competency": "Driving Innovation and Creativity",
+      "matched_indicator": "Creates a culture of constant change and innovation by encouraging ideation and providing the necessary resources to develop the ideas",
+      "score": 0.527999997138977
+    },
+    {
+      "chunk": "We move quickly, break barriers, and build things that actually make an impact.",
+      "section": "unknown",
+      "competency": "Drives Innovation and Change",
+      "matched_indicator": "Encourages and motivates others regarding to embrace change and allows for appropriate time and resources for the transition to take place smoothly and with as little disruption as possible achieves positive outcomes as a result",
+      "score": 0.5180000066757202
+    },
+    {
+      "chunk": "Whether it’s shipping a powerful experiment, cracking a new market, or unlocking a new growth lever—your wins are seen, celebrated, and amplified.",
+      "section": "unknown",
+      "competency": "Drive for Results",
+      "matched_indicator": "Exhibits a strong sense of urgency about achieving results",
+      "score": 0.5230000019073486
+    },
+    {
+      "chunk": "It’s the kind of environment where ideas spark over a cup of chai where teammates push each other to level up, and where every day feels like you’re building something that matters.",
+      "section": "unknown",
+      "competency": "Emotional Intelligence",
+      "matched_indicator": "Fosters a collaborative environment where team members work together to achieve common goals.",
+      "score": 0.5389999747276306
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+# V3 Skills Extraction Pipeline — Deep Dive
+
+## Architecture Overview
+
+```mermaid
+flowchart TD
+    PDF[/"📄 JD File (PDF/Text)"/]
+    S0["Stage 0: Preprocessing\n(Text Extraction + OCR + Section Segmentation)"]
+    S1["Stage 1: Chunking\n(Bullet/Sentence Splitting)"]
+    S2["Stage 2: LLM Extraction\n(Qwen2.5-7B Strict NER)"]
+    S3["Stage 3: Validation\n(Text-Match + JobBERT Recovery)"]
+    S4["Stage 4: Normalization\n(ESCO Taxonomy Mapping)"]
+    S5["Stage 5: Semantic Mapping\n(BI Competency FAISS Search)"]
+    S67["Stage 6 & 7: Aggregation\n(Merge + Evidence + Dedup)"]
+    OUT[/"📊 Final JSON Output"/]
+
+    PDF --> S0
+    S0 --> S1
+    S1 -->|"full_text (joined chunks)"| S2
+    S1 -->|"chunks list"| S5
+    S2 --> S3
+    S3 --> S4
+    S4 --> S67
+    S5 --> S67
+    S67 --> OUT
+
+    style S0 fill:#1e3a5f,color:#fff
+    style S1 fill:#2d4a6f,color:#fff
+    style S2 fill:#c0392b,color:#fff
+    style S3 fill:#d4ac0d,color:#000
+    style S4 fill:#27ae60,color:#fff
+    style S5 fill:#8e44ad,color:#fff
+    style S67 fill:#2c3e50,color:#fff
+```
+
+> [!NOTE]
+> The pipeline has **two parallel paths** after chunking:
+> - **Main path** (Stages 2→3→4): Extracts and validates **technical/hard skills**
+> - **Parallel path** (Stage 5): Extracts **behavioral/soft competencies** directly from chunks
+>
+> Both converge at Stage 6/7 for final output.
+
+---
+
+## Stage 0 — Preprocessing
+
+**File**: [stage0_preprocess.py](file:///d:/Mettl/Mettl%20Task/Skills%20Extraction/v3/pipeline/stage0_preprocess.py)
+
+### What It Does
+
+1. **Text Extraction** — Reads text from PDFs using `pdfplumber`. For scanned/image-based pages, it falls back to OCR (`EasyOCR`) only on pages where digital extraction yields poor results.
+2. **Text Cleaning** — Normalizes whitespace and formatting artefacts.
+3. **Section Segmentation** — Identifies JD headers (e.g., "Responsibilities", "Requirements", "Skills") and groups content under labeled sections. Irrelevant sections like "About Us", "Benefits", and "Perks" are dropped.
+
+### How It Works
+
+- Each page is first extracted digitally. Pages with fewer than 50 characters are flagged as "weak".
+- Only weak pages are rendered as images and run through OCR (parallelized for speed).
+- A quality scoring system compares digital vs OCR output and keeps whichever is better.
+- OCR is lazy-loaded — it's never initialized for clean digital PDFs, so there's zero cost when not needed.
+
+### Why This Stage Must Be Present
+
+- **Scanned PDFs** would produce empty input for the entire pipeline — zero skills extracted.
+- "About Us" and "Benefits" sections contain marketing language, not skills. Without filtering, the LLM would hallucinate false skills from company descriptions.
+- Uncleaned text with broken spacing causes tokenization and matching failures in every downstream stage.
+
+---
+
+## Stage 1 — Chunking
+
+**File**: [stage1_chunking.py](file:///d:/Mettl/Mettl%20Task/Skills%20Extraction/v3/pipeline/stage1_chunking.py)
+
+### What It Does
+
+Takes each section's text and splits it into **atomic units** — individual bullet points or sentences — each tagged with its source section name.
+
+### How It Works
+
+- Lines starting with bullet characters (`•`, `-`, `*`, numbered) are separated as individual chunks.
+- Longer prose paragraphs are split into sentences using spaCy's sentence boundary detector.
+- Very small fragments (< 4 words) are merged into adjacent chunks to avoid meaningless entries.
+- Bullet prefixes and numbering are stripped from the final chunk text.
+
+### Why This Stage Must Be Present
+
+- **Stage 5** (behavioral competency mapping) compares each chunk against competency indicators via embedding similarity. Full paragraphs would match too many indicators weakly, producing noisy results. Single sentences match precisely.
+- Section tags on each chunk enable **importance weighting** — a skill from "Requirements" carries more weight than one from "Nice to Have".
+- Evidence tracking in the final output needs granular chunks to link each competency back to the specific text that triggered it.
+
+---
+
+## Stage 2 — LLM Extraction (Qwen2.5-7B)
+
+**File**: [stage2_extraction.py](file:///d:/Mettl/Mettl%20Task/Skills%20Extraction/v3/pipeline/stage2_extraction.py)
+
+### What It Does
+
+Sends the **full JD text** to a locally-running **Qwen2.5-7B-Instruct** model and asks it to extract:
+- **`skills_explicit`** — concise technical skill names (e.g., "Python", "SQL", "REST APIs")
+- **`role`** — the job title
+- **`experience`** — the experience requirement phrase
+
+### How It Works
+
+- Uses strict prompt engineering that forces the model to extract only explicitly mentioned entities — no inference, no sentence-level phrases, no soft skills.
+- Runs with `temperature=0.0` (greedy decoding) for fully deterministic, reproducible output.
+- Receives the full joined text (not individual chunks) so the LLM has full context for deduplication and domain understanding.
+
+### Why This Stage Must Be Present
+
+- This is the **primary extraction engine**. No pattern-matching or token-level NER can match an LLM's ability to understand context, normalize phrasing, and distinguish skills from noise.
+- Without it, the pipeline relies solely on JobBERT (Stage 3's fallback), which produces noisy token-level output like `"identify"`, `"work"`, `"Consistentlyachieve"` — verbs and fragments, not clean skill entities.
+- Role and experience extraction are **only performed here** — no other stage provides these.
+
+---
+
+## Stage 3 — Validation & JobBERT Recovery
+
+**File**: [stage3_validation.py](file:///d:/Mettl/Mettl%20Task/Skills%20Extraction/v3/pipeline/stage3_validation.py)
+
+### What It Does
+
+Two responsibilities:
+1. **Validate** each LLM-extracted skill by confirming it actually appears in the original JD text (anti-hallucination).
+2. **Recover missed skills** by running JobBERT (a BERT model fine-tuned on job descriptions) as a safety net for skills the LLM overlooked.
+
+### How It Works
+
+**Validation**: Each LLM skill is checked for exact substring presence in the JD text. If not found exactly, a fuzzy string match (RapidFuzz) scores the similarity. The final confidence is: `base_confidence (0.90) × text_match_score`.
+
+**Recovery**: JobBERT NER runs over the full text and labels tokens as skills. Results are filtered (rejecting sub-tokens, stopwords, digits, and excessively long phrases) and deduplicated against LLM skills using an 85% fuzzy similarity threshold. Novel recoveries are added with a confidence of 0.85.
+
+**Experience parsing**: The raw experience string (e.g., "3-5 years") is parsed into structured `min_years` / `max_years` fields.
+
+### Why This Stage Must Be Present
+
+- LLMs can hallucinate skills that were never in the JD — validation catches this and assigns a confidence score reflecting how grounded each skill is.
+- LLMs can miss skills mentioned in passing or with unusual formatting — JobBERT's token-level NER recovers these. This **ensemble approach** (LLM for precision + JobBERT for recall) produces better results than either alone.
+- Without confidence scores, downstream consumers cannot distinguish high-certainty from dubious extractions.
+
+---
+
+## Stage 4 — Normalization (ESCO Taxonomy)
+
+**File**: [stage4_normalization.py](file:///d:/Mettl/Mettl%20Task/Skills%20Extraction/v3/pipeline/stage4_normalization.py)
+
+### What It Does
+
+Maps each validated skill to a **canonical form** from the ESCO taxonomy (~13,500 standardized skills, each with a unique URI).
+
+### How It Works
+
+Uses a three-tier fallback strategy:
+
+| Tier | Method | Threshold | Example |
+|------|--------|-----------|---------|
+| 1 | Exact case-insensitive match | — | `"python"` → `"Python"` |
+| 2 | Fuzzy string match (RapidFuzz) | ≥ 85% | `"javascrip"` → `"JavaScript"` |
+| 3 | Embedding similarity (FAISS + MiniLM) | ≥ 0.82 | `"negotiation"` → `"negotiate price"` |
+
+If none match, the original string is kept with `method: "unknown"`.
+
+At startup, all ESCO labels are embedded and indexed in FAISS — a one-time cost amortized across all JDs.
+
+### Why This Stage Must Be Present
+
+- The same skill appears in many forms across JDs: `"JS"`, `"javascript"`, `"JavaScript ES6+"`. Without normalization, these are treated as three different skills — making cross-JD comparison and aggregation impossible.
+- ESCO URIs provide **interoperability** — any system globally can reference the same skill by its URI.
+- Downstream analytics (e.g., "top 10 skills in demand") require standardized names to produce meaningful results.
+
+---
+
+## Stage 5 — Semantic Mapping (Behavioral Competencies)
+
+**File**: [stage5_semantic_mapping.py](file:///d:/Mettl/Mettl%20Task/Skills%20Extraction/v3/pipeline/stage5_semantic_mapping.py)
+
+### What It Does
+
+Maps each chunk to **behavioral/soft competencies** from Mettl's Competency BI database using FAISS semantic similarity search.
+
+> [!IMPORTANT]
+> This stage runs **independently** from Stages 2–4. It takes chunks directly from Stage 1 because behavioral competencies are **inferred from context**, not extracted as explicit entity names.
+
+### How It Works
+
+- All behavioral indicators from the BI database are embedded and stored in a FAISS index.
+- Each JD chunk is embedded and compared against the index to find the most similar behavioral indicator.
+- Matches with cosine similarity ≥ 0.50 are retained, linking the chunk to a named competency.
+- The threshold is intentionally lower than Stage 4 because the semantic gap between a JD sentence and a behavioral indicator description is naturally larger.
+
+### Why This Stage Must Be Present
+
+- JDs rarely name competencies explicitly. A bullet like *"Consistently achieve revenue targets in line with organizational objectives"* implies **Strategic Thinking** — no keyword or NER system would catch this. Only **semantic embedding comparison** can make this connection.
+- For many roles (sales, management, leadership), behavioral competencies are more important than technical skills.
+- Assessment design requires knowing **both** hard and soft skills to build balanced test plans.
+
+---
+
+## Stage 6 & 7 — Aggregation & Evidence Tracking
+
+**File**: [stage6_7_aggregation.py](file:///d:/Mettl/Mettl%20Task/Skills%20Extraction/v3/pipeline/stage6_7_aggregation.py)
+
+### What It Does
+
+Merges all upstream outputs into a single clean JSON document with metadata, and deduplicates behavioral competencies (keeping only the highest-scoring match per competency).
+
+### Output Structure
+
+```json
+{
+  "metadata": { "source_file", "parsed_sections", "total_chunks" },
+  "role": "...",
+  "experience": { "min_years", "max_years", "source" },
+  "technical_skills": { "explicit": [...], "implicit": [...] },
+  "behavioral_competencies": [...]
+}
+```
+
+### Why This Stage Must Be Present
+
+- Without it, the output is 5 separate data structures with no unified schema — unusable by any API or UI.
+- Multiple chunks often map to the same competency. Without deduplication, the output contains redundant entries. This stage keeps only the **best evidence** for each competency.
+- Metadata (source file, section count, chunk count) provides **traceability** for auditing and debugging.
+
+---
+
+## Data Flow Summary
+
+| Stage | Input | Output | Key Technology |
+|-------|-------|--------|----------------|
+| **0** | PDF/text file | `dict[section → text]` | pdfplumber, PyMuPDF, EasyOCR |
+| **1** | sections dict | `list[{text, section}]` | spaCy, regex |
+| **2** | full_text string | `{skills_explicit, role, experience}` | Qwen2.5-7B (HuggingFace) |
+| **3** | LLM output + full_text | `{validated_skills, role, experience}` | RapidFuzz, JobBERT NER |
+| **4** | validated_skills list | same + `normalized_skill`, `esco_uri` | ESCO CSV, RapidFuzz, FAISS, MiniLM |
+| **5** | chunks list | `{competencies}` | BI JSON, FAISS, MiniLM |
+| **6/7** | all stage outputs | final unified JSON | dedup logic |
+
+---
+
+## Key Design Decisions
+
+| Decision | Rationale |
+|----------|-----------|
+| LLM receives full text, FAISS receives individual chunks | LLM benefits from global context for dedup and domain understanding; FAISS needs focused input for precise similarity |
+| Two extraction systems (LLM + JobBERT) | Ensemble approach — LLM for precision, JobBERT for recall. Together they achieve better F1 than either alone |
+| ESCO as normalization taxonomy | EU's official skills standard — widely adopted, maintained, and provides globally unique URIs for interoperability |
+| Three-tier normalization fallback (exact → fuzzy → embedding) | Maximizes match rate while gracefully degrading — exact is fastest/most reliable, embedding catches semantic equivalents |
+| Behavioral mapping runs parallel to skill extraction | Competency inference doesn't depend on LLM output — it works on raw chunk semantics, making it architecturally independent |
