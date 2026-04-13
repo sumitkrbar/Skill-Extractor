@@ -1,0 +1,201 @@
+{
+  "metadata": {
+    "source_file": "Associate Manager - Customer Success JD.pdf",
+    "parsed_sections": [
+      "unknown",
+      "responsibilities",
+      "requirements"
+    ],
+    "total_chunks": 38
+  },
+  "role": "Associate - Customer Success",
+  "experience": {
+    "min_years": null,
+    "max_years": null,
+    "source": "any prior experience of operations/customer success would be preferred"
+  },
+  "technical_skills": {
+    "explicit": [
+      {
+        "skill": "Operations",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Operations",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Customer Success",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Customer Success",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Technical Team",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Technical Team",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Software Platform",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Software Platform",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "KPIs",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "KPIs",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Process Improvement",
+        "source": "llm",
+        "confidence": 0.66,
+        "text_match_score": 0.74,
+        "normalized_skill": "identify process improvements",
+        "normalization_method": "embedding",
+        "esco_uri": "http://data.europa.eu/esco/skill/958b8802-ec3e-4813-97f7-6c8f48610dbd"
+      },
+      {
+        "skill": "CRM",
+        "source": "llm",
+        "confidence": 0.6,
+        "text_match_score": 0.67,
+        "normalized_skill": "CRM",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "SCM",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "SCM",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      }
+    ],
+    "implicit": []
+  },
+  "behavioral_competencies": [
+    {
+      "chunk": "As well as overseeing all operational areas of the business, the role is central in supporting business growth.",
+      "section": "unknown",
+      "competency": "Creates Strategy",
+      "matched_indicator": "Serves as a role model to others, demonstrating commitment and dedication to business goals and objectives",
+      "score": 0.5789999961853027
+    },
+    {
+      "chunk": "He/she interacts directly with customers, internal stakeholders and providers.",
+      "section": "unknown",
+      "competency": "Networking",
+      "matched_indicator": "Connects with immediate stakeholders on a regular basis",
+      "score": 0.625
+    },
+    {
+      "chunk": "● Ensuring execution of Operational Processes to allow the business to efficiently operate and grow ● Ability to follow-up & coordinate with multiple internal stakeholders.",
+      "section": "responsibilities",
+      "competency": "Impact and Influence",
+      "matched_indicator": "Promotes organizational priorities and initiatives with external stakeholders.",
+      "score": 0.5910000205039978
+    },
+    {
+      "chunk": "● Following up clear metrics for performance measurement & turnaround times for each of the key processes.",
+      "section": "responsibilities",
+      "competency": "Innovation and Creativity",
+      "matched_indicator": "Implements new processes or tools that enhance efficiency and effectiveness",
+      "score": 0.5669999718666077
+    },
+    {
+      "chunk": "● Travel to client locations if needed to understand their needs, train them about Intugine's solutions and build relationships with them.",
+      "section": "responsibilities",
+      "competency": "Drives Innovation and Change",
+      "matched_indicator": "Promotes and initiates innovative solutions to address business issues for clients; the ability to generate new ideas, align processes, or find new solutions",
+      "score": 0.5199999809265137
+    },
+    {
+      "chunk": "● Manage customer worklist’s so customer requests are implemented as pace, ultimately improving customer service standards.",
+      "section": "responsibilities",
+      "competency": "Customer Focus",
+      "matched_indicator": "Accurately understands and promptly delivers on customers' needs, requests or complaints",
+      "score": 0.6209999918937683
+    },
+    {
+      "chunk": "An understanding of customer/client requirements is a must.",
+      "section": "requirements",
+      "competency": "Customer Centricity",
+      "matched_indicator": "Demonstrates an ability to accurately understand and deliver on customer requirements",
+      "score": 0.7670000195503235
+    },
+    {
+      "chunk": "You will deal in small daily matters, as well as larger aims and setting goals.",
+      "section": "requirements",
+      "competency": "Drive for Results",
+      "matched_indicator": "Sets challenging yet achievable goals for oneself, and is passionate towards achieving the same in a timely manner",
+      "score": 0.5410000085830688
+    },
+    {
+      "chunk": "A systematic organized approach to work is vital.",
+      "section": "requirements",
+      "competency": "Attention to Detail and Quality",
+      "matched_indicator": "Lays out clear work procedures and guidelines that are easy to follow",
+      "score": 0.6190000176429749
+    },
+    {
+      "chunk": "● Brilliant communication and interpersonal skills, for dealing with many types of people at all levels in a direct diplomatic way is essential.",
+      "section": "requirements",
+      "competency": "Customer-centric & Satisfaction",
+      "matched_indicator": "Is warm and friendly towards others and treats others with courtesy, sensitivity, and respect.",
+      "score": 0.527999997138977
+    },
+    {
+      "chunk": "● Soft skills, including effective time management, prioritizing and delegation, is a must.",
+      "section": "requirements",
+      "competency": "Navigating Ambiguity",
+      "matched_indicator": "Comfortably manages uncertain situations and achieves work objectives.",
+      "score": 0.5580000281333923
+    },
+    {
+      "chunk": "You must be able to lead, coach, inspire, support and motivate your team, and always seek to improve best practice.",
+      "section": "requirements",
+      "competency": "Leading by Example",
+      "matched_indicator": "Leads the team by modelling desired behavior and inspires them to do their best everyday",
+      "score": 0.6389999985694885
+    },
+    {
+      "chunk": "● Having natural creative flair and being full of ideas and energy to introduce new concepts and innovations would also be advantageous.",
+      "section": "requirements",
+      "competency": "Driving Innovation and Creativity",
+      "matched_indicator": "Creates a culture of constant change and innovation by encouraging ideation and providing the necessary resources to develop the ideas",
+      "score": 0.6869999766349792
+    },
+    {
+      "chunk": "● Desire to assume responsibility and work autonomously.",
+      "section": "requirements",
+      "competency": "Accountability",
+      "matched_indicator": "Holds oneself accountable to fulfil commitments and takes ownership for one's actions and decisions",
+      "score": 0.6320000290870667
+    },
+    {
+      "chunk": "● Highly organized and able to juggle numerous tasks.",
+      "section": "requirements",
+      "competency": "Managing Resources and Prioritizing Tasks",
+      "matched_indicator": "Performs and completes one's work in an organized and orderly manner.",
+      "score": 0.6549999713897705
+    }
+  ]
+}

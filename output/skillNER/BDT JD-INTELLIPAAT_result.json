@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "source_file": "BDT JD-INTELLIPAAT.pdf",
+    "parsed_sections": [
+      "unknown",
+      "responsibilities"
+    ],
+    "total_chunks": 22
+  },
+  "role": "Business Development Trainee/Associate",
+  "experience": {
+    "min_years": null,
+    "max_years": null,
+    "source": "should have decent exposure working with any crm like salesforce, zoho, etc."
+  },
+  "technical_skills": {
+    "explicit": [
+      {
+        "skill": "business development",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "business development",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "crm",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "crm",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      }
+    ],
+    "implicit": []
+  },
+  "behavioral_competencies": [
+    {
+      "chunk": "⦁ Follow up on leads and conduct research to identify potential prospects.",
+      "section": "responsibilities",
+      "competency": "Agility and Change Management",
+      "matched_indicator": "Leads change initiatives and communicates the vision effectively to the team",
+      "score": 0.5989999771118164
+    },
+    {
+      "chunk": "⦁ Consistentlyachieve revenue targets in line with team/organizational objectives.",
+      "section": "responsibilities",
+      "competency": "Strategic Thinking",
+      "matched_indicator": "Aligns team objectives with organizational strategy and vision, ensuring coherence",
+      "score": 0.5899999737739563
+    },
+    {
+      "chunk": "⦁ Proactively identifying cross-selling/up-selling opportunities with existing customers.",
+      "section": "responsibilities",
+      "competency": "Drives Innovation and Change",
+      "matched_indicator": "Promotes and initiates innovative solutions to address business issues for clients; the ability to generate new ideas, align processes, or find new solutions",
+      "score": 0.5270000100135803
+    },
+    {
+      "chunk": "⦁ Managing all pre-sales to post-sales support activities for the assigned leads.",
+      "section": "responsibilities",
+      "competency": "Learning and Growth Orientation",
+      "matched_indicator": "Leads initiatives for knowledge sharing and continuous improvement across the organization",
+      "score": 0.5230000019073486
+    },
+    {
+      "chunk": "⦁ To understand customer requirements in the geography assigned and future product portfolio improvement based on past customer feedback.",
+      "section": "responsibilities",
+      "competency": "Customer Centricity",
+      "matched_indicator": "Demonstrates an ability to accurately understand and deliver on customer requirements",
+      "score": 0.6000000238418579
+    },
+    {
+      "chunk": "Skills Preferred: ⦁ Excellent spoken and verbal skills ⦁ Abilityto persuade and negotiate ⦁",
+      "section": "responsibilities",
+      "competency": "Abstract Reasoning",
+      "matched_indicator": "Ability to learn new skills quickly and efficiently.",
+      "score": 0.6240000128746033
+    },
+    {
+      "chunk": "Abilityto work under stress ⦁",
+      "section": "responsibilities",
+      "competency": "Stress Management",
+      "matched_indicator": "Demonstrates the ability to maintain stability with regards to one's emotions as well as work when faced with challenges.",
+      "score": 0.6010000109672546
+    }
+  ]
+}

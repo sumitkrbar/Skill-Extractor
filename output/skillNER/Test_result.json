@@ -1,0 +1,356 @@
+{
+  "metadata": {
+    "source_file": "Test.pdf",
+    "parsed_sections": [
+      "unknown"
+    ],
+    "total_chunks": 29
+  },
+  "role": "AI Agent-driven professional development and hiring platform developer",
+  "experience": {
+    "min_years": 3,
+    "max_years": 5,
+    "source": "3-5 years"
+  },
+  "technical_skills": {
+    "explicit": [
+      {
+        "skill": "Machine Learning Models",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "machine learning",
+        "normalization_method": "embedding",
+        "esco_uri": "http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43"
+      },
+      {
+        "skill": "LLM",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "LLM",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Computer Vision",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "computer vision",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/7b0d5000-00da-4864-b776-6de49a87a669"
+      },
+      {
+        "skill": "NLP",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "NLP",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Reinforcement Learning",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Reinforcement Learning",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "YOLO",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "YOLO",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "NER",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "NER",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "BERT",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "BERT",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "SpaCy",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "SpaCy",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "OpenCV",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "OpenCV",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Tesseract",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Tesseract",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Falcon",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Falcon",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": ".NET Core",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": ".NET Core",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "C#",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "C#",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a"
+      },
+      {
+        "skill": "ReactJS",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "ReactJS",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "CSS",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "CSS",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777"
+      },
+      {
+        "skill": "HTML",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "HTML",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "JavaScript",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "JavaScript",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7"
+      },
+      {
+        "skill": "MongoDB",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "MongoDB",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Redis",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Redis",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Layer 3-7",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Layer 3-7",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Nginx",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Nginx",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Load Balancing",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Load Balancing",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Reverse Proxy",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Reverse Proxy",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Software Firewall",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Software Firewall",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Kafka",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Kafka",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "RabbitMQ",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "RabbitMQ",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Elastic Search",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Elastic Search",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "silicon valley",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "silicon valley",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "iit",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "iit",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "collaboration",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "collaboration",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "machine learning",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "machine learning",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43"
+      },
+      {
+        "skill": "firewall",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "implement a firewall",
+        "normalization_method": "embedding",
+        "esco_uri": "http://data.europa.eu/esco/skill/e5b5053e-0ef6-4c4e-a3f2-42f955f4322c"
+      },
+      {
+        "skill": "computer science",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "computer science",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787"
+      }
+    ],
+    "implicit": []
+  },
+  "behavioral_competencies": [
+    {
+      "chunk": "(Silicon Valley) Incubated by TESCRA Inc • Created by IIT’ians (with Passion & • Perfection) Led by a Visionary Leadership team • Progressive path for becoming a unicorn in • the next 3-5 years ACHNET is a community of Achievers aka • “Achiever's Network” #1 Worlds Leading AI-driven marketplace & • and employee transformation platform Explore more: www.achnet.com • COMPANY OVERVIEW Achiever’s Network is an AI Agent–driven professional development and hiring platform powered by iJupiter .",
+      "section": "unknown",
+      "competency": "Driving Innovation and Creativity",
+      "matched_indicator": "Understands the future of the industry and is effectively able to ensure the organization stays ahead of the curve by innovating continuously.",
+      "score": 0.5120000243186951
+    },
+    {
+      "chunk": "For professionals, it supports career growth with tools like video resumes, skill badges, and coaching sessions, while enabling seamless collaboration with certified coaches through a dedicated marketplace.",
+      "section": "unknown",
+      "competency": "Coaching and Development",
+      "matched_indicator": "Engages in regular coaching sessions to discuss progress, challenges, and growth opportunities",
+      "score": 0.6269999742507935
+    },
+    {
+      "chunk": "• Reducing Hiring Time •Finding New Opportunities Client Acquisition • • Improving Employee productivity",
+      "section": "unknown",
+      "competency": "Innovation",
+      "matched_indicator": "Identifies and utilizes newer technology or solutions to increase job effectiveness",
+      "score": 0.5630000233650208
+    },
+    {
+      "chunk": "DELIVERING TAILORED SOLUTIONS For Business For Professionals For Coaches Optimizing Talent Management •Establishing Credibility A marketplace for Coaches",
+      "section": "unknown",
+      "competency": "Team Development and Collaboration",
+      "matched_indicator": "Coaches team members to enhance their skills and capabilities through challenging opportunities",
+      "score": 0.6740000247955322
+    }
+  ]
+}

@@ -27,9 +27,11 @@ HF_MODEL_ID         = "Qwen/Qwen2.5-7B-Instruct"
 LLM_TIMEOUT_SECONDS = 120
 LLM_TEMPERATURE     = 0.0
 
-# ── Stage 3 – Validation & JobBERT ───────────────────────────────────────────
+# ── Stage 3 – Validation & SkillNER ──────────────────────────────────────────
 SPACY_MODEL = "en_core_web_sm"
-JOBBERT_MODEL = "jjzha/jobbert_skill_extraction"
+SKILLNER_MODEL = "Nucha/Nucha_SkillNER_BERT"
+SKILLNER_MIN_SCORE = 0.80            # minimum NER confidence to keep an entity
+SKILLNER_ENTITY_TYPES = {"HSKILL"}   # only keep hard skills; add "SSKILL" to include soft
 
 # ── Stage 4 – Normalization ──────────────────────────────────────────────────
 FLASHTEXT_CASE_SENSITIVE = False
@@ -44,7 +46,7 @@ BI_MAP_TOP_K       = 1
 # ── Confidence values assigned per stage ─────────────────────────────────────
 CONFIDENCE = {
     "llm":       0.90,
-    "jobbert":   0.85,
+    "skillner": 0.85,
     "exact":     1.00,
 }
 

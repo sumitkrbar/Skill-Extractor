@@ -30,7 +30,7 @@ def process_single_jd(file_path: Path) -> dict:
     llm_output = extract_explicit_entities(full_text)
     print(f"  -> Extracted {len(llm_output.get('skills_explicit', []))} explicit skills. Role: {llm_output.get('role', '')}")
     
-    print("Stage 3: Validation & JobBERT Recovery...")
+    print("Stage 3: Validation & SkillNER Recovery...")
     validated_output = run_stage3(llm_output, full_text)
     print(f"  -> Validated {len(validated_output.get('validated_skills', []))} total skills.")
     

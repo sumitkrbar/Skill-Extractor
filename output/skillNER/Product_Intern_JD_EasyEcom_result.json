@@ -1,0 +1,141 @@
+{
+  "metadata": {
+    "source_file": "Product_Intern_JD_EasyEcom.pdf",
+    "parsed_sections": [
+      "unknown"
+    ],
+    "total_chunks": 26
+  },
+  "role": "Product Intern",
+  "experience": {
+    "min_years": null,
+    "max_years": null,
+    "source": "open for b.tech cse students (batch 2025 & 2026)"
+  },
+  "technical_skills": {
+    "explicit": [
+      {
+        "skill": "JIRA",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "JIRA",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "Confluence",
+        "source": "llm",
+        "confidence": 0.9,
+        "text_match_score": 1.0,
+        "normalized_skill": "Confluence",
+        "normalization_method": "unknown",
+        "esco_uri": ""
+      },
+      {
+        "skill": "product management",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "project management",
+        "normalization_method": "fuzzy",
+        "esco_uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388"
+      },
+      {
+        "skill": "inventory management",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "inventory management rules",
+        "normalization_method": "fuzzy",
+        "esco_uri": "http://data.europa.eu/esco/skill/5aaf2780-04d7-4bbf-8b06-af36eafe8eba"
+      },
+      {
+        "skill": "e - commerce",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "e-commerce systems",
+        "normalization_method": "embedding",
+        "esco_uri": "http://data.europa.eu/esco/skill/b1272de4-1f5f-408b-8b26-061f2550fc72"
+      },
+      {
+        "skill": "project management",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "project management",
+        "normalization_method": "exact",
+        "esco_uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388"
+      },
+      {
+        "skill": "agile",
+        "source": "skillner",
+        "confidence": 0.85,
+        "text_match_score": 1.0,
+        "normalized_skill": "Agile development",
+        "normalization_method": "embedding",
+        "esco_uri": "http://data.europa.eu/esco/skill/dba46f87-0831-49cd-a1c7-340a653c0221"
+      }
+    ],
+    "implicit": []
+  },
+  "behavioral_competencies": [
+    {
+      "chunk": "This role is ideal for students interested in product management and eager to learn how product teams work with engineering, design, and business teams to build impactful solutions.",
+      "section": "unknown",
+      "competency": "Team Management",
+      "matched_indicator": "Helps individual team members gain a better understanding of their strengths and areas of development and provides opportunities to them to work on their limitations",
+      "score": 0.5289999842643738
+    },
+    {
+      "chunk": "We are a fast-growing e-commerce technology company helping businesses manage and scale their online stores with speed, efficiency, and innovation.",
+      "section": "unknown",
+      "competency": "Driving Innovation and Creativity",
+      "matched_indicator": "Understands the future of the industry and is effectively able to ensure the organization stays ahead of the curve by innovating continuously.",
+      "score": 0.5070000290870667
+    },
+    {
+      "chunk": "Our solutions power thousands of merchants, enabling seamless online shopping experiences for millions of customers worldwide.",
+      "section": "unknown",
+      "competency": "Drives Innovation and Change",
+      "matched_indicator": "Promotes and initiates innovative solutions to address business issues for clients; the ability to generate new ideas, align processes, or find new solutions",
+      "score": 0.5490000247955322
+    },
+    {
+      "chunk": "(cid:127) Collaborate with engineering, design, and operations teams to track feature development and releases.",
+      "section": "unknown",
+      "competency": "Impact and Influence",
+      "matched_indicator": "Connects with others to build consensus on key initiatives and projects.",
+      "score": 0.5389999747276306
+    },
+    {
+      "chunk": "(cid:127) Analyze product usage data and customer feedback to identify improvement opportunities.",
+      "section": "unknown",
+      "competency": "Customer and Stakeholder Centricity",
+      "matched_indicator": "Evaluates customer feedback for continuous improvement and innovation in service delivery",
+      "score": 0.5460000038146973
+    },
+    {
+      "chunk": "What Makes You a Great Fit (cid:127) Strong analytical and problem-solving mindset.",
+      "section": "unknown",
+      "competency": "Abstract Reasoning",
+      "matched_indicator": "Ability to grasp the bigger picture, think clearly and effectively solve complex problems",
+      "score": 0.6119999885559082
+    },
+    {
+      "chunk": "(cid:127) Ability to break down problems and think from a user’s perspective.",
+      "section": "unknown",
+      "competency": "Analytical Thinking",
+      "matched_indicator": "Is able to recognize problems and solve them efficiently",
+      "score": 0.5260000228881836
+    },
+    {
+      "chunk": "(cid:127) Mentorship from experienced product leaders and engineers.",
+      "section": "unknown",
+      "competency": "Learning and Growth Orientation",
+      "matched_indicator": "Mentors colleagues in their learning journeys and career development",
+      "score": 0.5540000200271606
+    }
+  ]
+}

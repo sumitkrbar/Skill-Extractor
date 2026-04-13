@@ -20,4 +20,7 @@ dependencies = [
     "transformers>=5.4.0",
     "accelerate>=0.26.0",
     "easyocr>=1.7.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "python-multipart>=0.0.20",
 ]
